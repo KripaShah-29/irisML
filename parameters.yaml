@@ -1,0 +1,14 @@
+
+# Hyperparameters
+learning_rate: 0.01
+epochs: 100
+batch_size: 8
+
+# Dataset parameters
+test_size: 0.2
+random_state: 42
+
+# Model parameters
+hidden_layer_1: 16
+hidden_layer_2: 8
+num_classes: 3
